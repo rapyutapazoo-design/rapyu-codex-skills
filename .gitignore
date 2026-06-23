@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local editor and tooling state
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/

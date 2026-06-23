@@ -1,0 +1,7 @@
+interface:
+  display_name: "Consultant Mode"
+  short_description: "実装前に方針と選択肢を検討する相談モード"
+  default_prompt: "Use $consultant-mode to compare options before implementation."
+
+policy:
+  allow_implicit_invocation: true
