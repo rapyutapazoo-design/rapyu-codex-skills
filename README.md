@@ -140,4 +140,4 @@ Codex からは、スキル名を明示して呼び出すか、各スキルの�
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+Licensed under the [Apache License 2.0](./LICENSE). You may use, modify, redistribute and use it commercially. When you redistribute or publish it, include `LICENSE` and keep the attribution in [`NOTICE`](./NOTICE) (author name and repository URL).
