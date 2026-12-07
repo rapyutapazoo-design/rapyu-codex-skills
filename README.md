@@ -1,8 +1,8 @@
 # rapyu-codex-skills
 
-A small collection of personal Codex skills for consultation and implementation planning.
+A small collection of personal Codex skills for consultation, planning, autonomous execution and image creation.
 
-このリポジトリは、Codex で利用するための個人用スキル集です。実装前の方針検討や、合意した内容を実装計画書に落とし込むためのスキルを含みます。
+このリポジトリは、Codex で利用するための個人用スキル集です。実装前の方針検討、実装計画書の作成、自律実行、画像の生成・編集のためのスキルを含みます。
 
 ## Skills
 
@@ -43,6 +43,8 @@ A small collection of personal Codex skills for consultation and implementation 
 設定は `autonomous-workflow/config/model-policy.json`、厳密実行の手順と制約は [execution.md](autonomous-workflow/references/execution.md) を参照してください。
 
 通常モードの具体的な運用は [並列処理](autonomous-workflow/references/parallel-execution.md)、[ブラウザー操作](autonomous-workflow/references/browser-operations.md)、[サーバー操作](autonomous-workflow/references/server-operations.md)、[検証](autonomous-workflow/references/verification.md) を参照してください。スキルを配置するだけでChromeやサーバーへ接続されるわけではなく、利用時に接続・権限を確認します。厳密ランナーには並列スケジューラーやブラウザーログインの引き継ぎ機能はありません。
+
+このスキルは [codex-autonomous-workflow](https://github.com/rapyutapazoo-design/codex-autonomous-workflow) にも同じ内容を置いています。更新はこのリポジトリで行い、そちらへ反映してください。
 
 ### adaptive-image-director
 
@@ -96,6 +98,9 @@ autonomous-workflow/
   scripts/check_sensitive_diff.py
   scripts/verification.py
   tests/test_workflow.py
+  tests/test_execution_features.py
+  tests/test_publication.py
+  tests/test_verification.py
 
 adaptive-image-director/
   SKILL.md
