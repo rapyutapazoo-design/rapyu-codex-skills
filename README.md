@@ -56,6 +56,16 @@ A small collection of personal Codex skills for consultation and implementation 
 
 プラグイン形式のコピーを `plugins/adaptive-image-director/` に置いています。`SKILL.md` を更新するときは両方に反映してください。
 
+### kintone-portal-cover
+
+マンション住民向け kintone ポータルの、季節・行事のカバー画像を生成・編集するスキルです。
+
+主な用途:
+
+- 1920×128px の PNG（5MB以下）のカバー画像の作成
+- 左側約40%をポータル名の余白にした構図の調整
+- 見切れた画像の補完と、納品前の寸法・見た目の確認
+
 ## Repository Structure
 
 ```text
@@ -94,6 +104,11 @@ adaptive-image-director/
 plugins/adaptive-image-director/
   .codex-plugin/plugin.json
   skills/adaptive-image-director/
+
+kintone-portal-cover/
+  SKILL.md
+  agents/openai.yaml
+  assets/autumn-reference.png
 ```
 
 ## Usage
@@ -107,6 +122,7 @@ $CODEX_HOME/skills/consultant-mode
 $CODEX_HOME/skills/implementation-plan-writer
 $CODEX_HOME/skills/autonomous-workflow
 $CODEX_HOME/skills/adaptive-image-director
+$CODEX_HOME/skills/kintone-portal-cover
 ```
 
 Codex からは、スキル名を明示して呼び出すか、各スキルの説明に合う依頼を行うことで利用できます。

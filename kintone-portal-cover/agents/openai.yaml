@@ -1,0 +1,4 @@
+interface:
+  display_name: "kintoneポータルカバー生成"
+  short_description: "季節や行事に合わせた1920×128pxのポータルカバーを生成"
+  default_prompt: "$kintone-portal-cover を使って、クリスマスのキントーンポータル用カバー画像を3案作成してください。"
