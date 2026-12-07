@@ -1,0 +1,7 @@
+interface:
+  display_name: "Adaptive Image Director"
+  short_description: "画像要件を調整し、生成・編集・プロンプト作成まで一貫支援"
+  default_prompt: "Use $adaptive-image-director to refine my requirements and create a polished flat image."
+
+policy:
+  allow_implicit_invocation: true

@@ -11,3 +11,10 @@
 *.log
 tmp/
 temp/
+
+# Generated deliverables (not part of the skills)
+output/
+
+# Python caches
+__pycache__/
+*.pyc

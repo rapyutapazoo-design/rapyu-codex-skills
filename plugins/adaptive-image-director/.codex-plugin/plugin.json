@@ -1,0 +1,26 @@
+{
+  "name": "adaptive-image-director",
+  "version": "1.0.0",
+  "description": "Refine image requirements and create, edit, or prompt polished raster images.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Adaptive Image Director",
+    "shortDescription": "画像要件を調整し、生成・編集・プロンプト作成まで支援",
+    "longDescription": "ユーザーの入力負担を抑えながら画像要件を整理し、通常のラスター画像、16:9のスライド風画像、画像編集、再利用可能な生成プロンプトを作成します。PowerPointなどのプレゼンテーション形式は生成しません。",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Image generation",
+      "Image editing",
+      "Prompt refinement"
+    ],
+    "defaultPrompt": [
+      "画像の要件を整理して、完成度の高い画像を生成してください。",
+      "16:9で、スライド全体として使える一枚画像を作ってください。",
+      "画像生成用の再利用可能なプロンプトを作ってください。"
+    ]
+  }
+}

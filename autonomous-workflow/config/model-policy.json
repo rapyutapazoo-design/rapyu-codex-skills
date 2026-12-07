@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "mode": "hybrid",
+  "max_escalations": 1,
+  "max_review_cycles": 2,
+  "profiles": {
+    "light": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "low"
+      },
+      {
+        "model": "gpt-5.6-luna",
+        "effort": "low"
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "effort": "low"
+      }
+    ],
+    "standard": [
+      {
+        "model": "gpt-6-sol",
+        "effort": "medium"
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "effort": "medium"
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "effort": "medium"
+      }
+    ],
+    "balanced": [
+      {
+        "model": "gpt-6-sol",
+        "effort": "high"
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "effort": "high"
+      }
+    ],
+    "high": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "high"
+      }
+    ],
+    "deep": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "xhigh"
+      }
+    ]
+  },
+  "phases": {
+    "research": {
+      "profile": "light",
+      "complex_profile": "standard",
+      "escalated_profile": "high",
+      "signals": [
+        "conflicting_sources",
+        "complex_code_trace",
+        "unfamiliar_technology"
+      ]
+    },
+    "consult": {
+      "profile": "high",
+      "complex_profile": "high",
+      "escalated_profile": "deep",
+      "signals": [
+        "architecture_change",
+        "ambiguous_requirements",
+        "multi_system_impact"
+      ]
+    },
+    "plan": {
+      "profile": "balanced",
+      "complex_profile": "balanced",
+      "escalated_profile": "high",
+      "signals": [
+        "data_migration",
+        "compatibility",
+        "complex_dependencies"
+      ]
+    },
+    "implement": {
+      "profile": "standard",
+      "complex_profile": "standard",
+      "escalated_profile": "high",
+      "signals": [
+        "difficult_bug",
+        "concurrency",
+        "large_refactor"
+      ]
+    },
+    "review": {
+      "profile": "balanced",
+      "complex_profile": "balanced",
+      "escalated_profile": "high",
+      "signals": [
+        "authentication",
+        "authorization",
+        "sensitive_data",
+        "data_loss"
+      ]
+    },
+    "push": {
+      "profile": "light",
+      "complex_profile": "standard",
+      "escalated_profile": "standard",
+      "signals": []
+    }
+  }
+}

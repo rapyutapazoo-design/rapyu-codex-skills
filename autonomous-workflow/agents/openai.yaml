@@ -1,0 +1,7 @@
+interface:
+  display_name: "Autonomous Workflow"
+  short_description: "Autonomous work with scoped parallel tasks and verification"
+  default_prompt: "Use $autonomous-workflow to complete this authorized task, choose available code, browser or server tools, parallelize independent work, and verify the result."
+
+policy:
+  allow_implicit_invocation: true
